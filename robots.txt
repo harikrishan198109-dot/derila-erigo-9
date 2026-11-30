@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://us-derila-ergo.vercel.app/sitemap.xml
